@@ -3,7 +3,7 @@ import io.restassured.module.kotlin.extensions.Then
 import io.restassured.module.kotlin.extensions.When
 import org.hamcrest.Matchers.`is`
 
-class StepImplementationKt {
+class Step {
     @Step("Say pong then ping")
     fun healthCheck() {
         When {

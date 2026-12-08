@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b8141de0-970d-4344-b47a-a14bf4635fb0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../backend-specs/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../backend-specs/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.dockerignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/e2e-specs.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/env/default/default.properties" beforeDir="false" afterPath="$PROJECT_DIR$/env/default/default.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/libs/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/specs/example.spec" beforeDir="false" afterPath="$PROJECT_DIR$/specs/example.spec" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/StepImplementation.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.9050477912353926E-20" />
+      <entry key="MS500" value="1.2377518497820895E-4" />
+      <entry key="S2" value="0.11228631979865983" />
+      <entry key="S5" value="0.6037948988108583" />
+      <entry key="S10" value="1.281794855342205" />
+      <entry key="S30" value="2.509449883102032" />
+      <entry key="S60" value="3.409211356791023" />
+      <entry key="M2" value="5.589241174655705" />
+      <entry key="M5" value="13.364410068089608" />
+      <entry key="M10" value="24.323147044173147" />
+      <entry key="M15" value="33.73085732986117" />
+      <entry key="M30" value="52.70162094955064" />
+      <entry key="H1" value="69.4806827427389" />
+      <entry key="H2" value="80.88219941442235" />
+      <entry key="H4" value="87.56105103631462" />
+      <entry key="D1" value="93.70354443901913" />
+      <entry key="W1" value="94.81335202330574" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000009098846" />
+      <entry key="S10" value="1.000030204325272" />
+      <entry key="S30" value="1.0353942639966545" />
+      <entry key="S60" value="1.2740564752052763" />
+      <entry key="M2" value="2.0177878412362658" />
+      <entry key="M5" value="3.925370255810308" />
+      <entry key="M10" value="5.584062617906071" />
+      <entry key="M15" value="6.495797477639231" />
+      <entry key="M30" value="7.824942212037796" />
+      <entry key="H1" value="8.76322966165501" />
+      <entry key="H2" value="9.336553131331087" />
+      <entry key="H4" value="9.655842987860217" />
+      <entry key="D1" value="9.940803430946655" />
+      <entry key="W1" value="9.991496839915824" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.976251957182227E-7" />
+      <entry key="MS500" value="0.0496365777169723" />
+      <entry key="S2" value="0.5835946666668793" />
+      <entry key="S5" value="1.3434777020779185" />
+      <entry key="S10" value="2.1416263486469744" />
+      <entry key="S30" value="3.4941278367693016" />
+      <entry key="S60" value="4.650607829322432" />
+      <entry key="M2" value="7.578128249565915" />
+      <entry key="M5" value="17.265777646225725" />
+      <entry key="M10" value="29.889976977202412" />
+      <entry key="M15" value="40.21331016338266" />
+      <entry key="M30" value="60.51858341481567" />
+      <entry key="H1" value="78.23947472996542" />
+      <entry key="H2" value="90.2163990349413" />
+      <entry key="H4" value="97.21568005715467" />
+      <entry key="D1" value="103.64414003261231" />
+      <entry key="W1" value="104.80481903249006" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3N7beoyjY7dNvg4eGAHGMkFo2xb" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gauge Execution.Vowel counts in single word.executor": "Run",
+    "Gauge Execution.example.spec (1).executor": "Run",
+    "Gauge Execution.example.spec (2).executor": "Run",
+    "Gauge Execution.example.spec (3).executor": "Run",
+    "Gauge Execution.example.spec (4).executor": "Run",
+    "Gauge Execution.example.spec.executor": "Run",
+    "Gauge Execution.スクショが取れる.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/rentaro.mori/src/competition/e2e-specs/src/test/kotlin",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Facets",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.39195403",
+    "settings.editor.selected.configurable": "compose.resources.settings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/kotlin" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gauge Execution.スクショが取れる">
+    <configuration name="スクショが取れる" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+      <setting name="environment" value="" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/sample.spec:3" />
+      <setting name="tags" value="" />
+      <setting name="parallelNodes" value="" />
+      <setting name="execInParallel" value="false" />
+      <setting name="programParameters" value="" />
+      <setting name="workingDirectory" value="" />
+      <setting name="moduleName" value="gauge_java_maven" />
+      <envMap />
+      <setting name="rowsRange" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="example.spec (2)" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+      <setting name="environment" value="" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/example.spec" />
+      <setting name="tags" value="" />
+      <setting name="parallelNodes" value="" />
+      <setting name="execInParallel" value="false" />
+      <setting name="programParameters" value="" />
+      <setting name="workingDirectory" value="" />
+      <setting name="moduleName" value="gauge_java_maven" />
+      <envMap />
+      <setting name="rowsRange" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="example.spec (3)" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+      <setting name="environment" value="" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/example.spec" />
+      <setting name="tags" value="" />
+      <setting name="parallelNodes" value="" />
+      <setting name="execInParallel" value="false" />
+      <setting name="programParameters" value="" />
+      <setting name="workingDirectory" value="" />
+      <setting name="moduleName" value="gauge_java_maven" />
+      <envMap />
+      <setting name="rowsRange" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="example.spec (4)" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+      <setting name="environment" value="" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/example.spec" />
+      <setting name="tags" value="" />
+      <setting name="parallelNodes" value="" />
+      <setting name="execInParallel" value="false" />
+      <setting name="programParameters" value="" />
+      <setting name="workingDirectory" value="" />
+      <setting name="moduleName" value="gauge_java_maven" />
+      <envMap />
+      <setting name="rowsRange" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="example.spec" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+      <setting name="environment" value="" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/example.spec" />
+      <setting name="tags" value="" />
+      <setting name="parallelNodes" value="" />
+      <setting name="execInParallel" value="false" />
+      <setting name="programParameters" value="" />
+      <setting name="workingDirectory" value="" />
+      <setting name="moduleName" value="gauge_java_maven" />
+      <envMap />
+      <setting name="rowsRange" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gauge Execution.スクショが取れる" />
+        <item itemvalue="Gauge Execution.example.spec" />
+        <item itemvalue="Gauge Execution.example.spec (4)" />
+        <item itemvalue="Gauge Execution.example.spec (3)" />
+        <item itemvalue="Gauge Execution.example.spec (2)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b8141de0-970d-4344-b47a-a14bf4635fb0" name="Changes" comment="" />
+      <created>1796601150841</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796601150841</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

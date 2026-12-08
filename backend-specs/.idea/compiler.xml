@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="gauge_java_maven" />
         <module name="specs" />
+        <module name="backend-specs" />
       </profile>
     </annotationProcessing>
   </component>

@@ -5,22 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b8141de0-970d-4344-b47a-a14bf4635fb0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../backend-specs/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../backend-specs/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.dockerignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/e2e-specs.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/env/default/default.properties" beforeDir="false" afterPath="$PROJECT_DIR$/env/default/default.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/libs/.gitkeep" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/specs/example.spec" beforeDir="false" afterPath="$PROJECT_DIR$/specs/example.spec" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/StepImplementation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/Steps.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/Steps.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,61 +23,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.9050477912353926E-20" />
-      <entry key="MS500" value="1.2377518497820895E-4" />
-      <entry key="S2" value="0.11228631979865983" />
-      <entry key="S5" value="0.6037948988108583" />
-      <entry key="S10" value="1.281794855342205" />
-      <entry key="S30" value="2.509449883102032" />
-      <entry key="S60" value="3.409211356791023" />
-      <entry key="M2" value="5.589241174655705" />
-      <entry key="M5" value="13.364410068089608" />
-      <entry key="M10" value="24.323147044173147" />
-      <entry key="M15" value="33.73085732986117" />
-      <entry key="M30" value="52.70162094955064" />
-      <entry key="H1" value="69.4806827427389" />
-      <entry key="H2" value="80.88219941442235" />
-      <entry key="H4" value="87.56105103631462" />
-      <entry key="D1" value="93.70354443901913" />
-      <entry key="W1" value="94.81335202330574" />
+      <entry key="MS100" value="1.0000002915001578" />
+      <entry key="MS500" value="1.049309177553279" />
+      <entry key="S2" value="1.4712289241553422" />
+      <entry key="S5" value="1.740104041682029" />
+      <entry key="S10" value="1.8602929975781675" />
+      <entry key="S30" value="1.9510765257409828" />
+      <entry key="S60" value="1.9752315241730976" />
+      <entry key="M2" value="1.9875381127698808" />
+      <entry key="M5" value="1.9949964844011583" />
+      <entry key="M10" value="1.9975025865692086" />
+      <entry key="M15" value="1.9996912240363471" />
+      <entry key="M30" value="2.26310219402433" />
+      <entry key="H1" value="6.255122071869162" />
+      <entry key="H2" value="24.776047423686055" />
+      <entry key="H4" value="64.45890585403112" />
+      <entry key="D1" value="161.95474982059014" />
+      <entry key="W1" value="191.52275507702018" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000009098846" />
-      <entry key="S10" value="1.000030204325272" />
-      <entry key="S30" value="1.0353942639966545" />
-      <entry key="S60" value="1.2740564752052763" />
-      <entry key="M2" value="2.0177878412362658" />
-      <entry key="M5" value="3.925370255810308" />
-      <entry key="M10" value="5.584062617906071" />
-      <entry key="M15" value="6.495797477639231" />
-      <entry key="M30" value="7.824942212037796" />
-      <entry key="H1" value="8.76322966165501" />
-      <entry key="H2" value="9.336553131331087" />
-      <entry key="H4" value="9.655842987860217" />
-      <entry key="D1" value="9.940803430946655" />
-      <entry key="W1" value="9.991496839915824" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.51411352285543E-126" />
+      <entry key="S60" value="1.231161047098819E-63" />
+      <entry key="M2" value="3.694516277386919E-32" />
+      <entry key="M5" value="5.098778198584221E-13" />
+      <entry key="M10" value="1.9128542125635677E-6" />
+      <entry key="M15" value="3.1983399969059777E-4" />
+      <entry key="M30" value="0.05566485028459844" />
+      <entry key="H1" value="0.7801973256457999" />
+      <entry key="H2" value="3.3394778310408153" />
+      <entry key="H4" value="7.7008729343061795" />
+      <entry key="D1" value="16.900316401994868" />
+      <entry key="W1" value="19.520014339274848" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.976251957182227E-7" />
-      <entry key="MS500" value="0.0496365777169723" />
-      <entry key="S2" value="0.5835946666668793" />
-      <entry key="S5" value="1.3434777020779185" />
-      <entry key="S10" value="2.1416263486469744" />
-      <entry key="S30" value="3.4941278367693016" />
-      <entry key="S60" value="4.650607829322432" />
-      <entry key="M2" value="7.578128249565915" />
-      <entry key="M5" value="17.265777646225725" />
-      <entry key="M10" value="29.889976977202412" />
-      <entry key="M15" value="40.21331016338266" />
-      <entry key="M30" value="60.51858341481567" />
-      <entry key="H1" value="78.23947472996542" />
-      <entry key="H2" value="90.2163990349413" />
-      <entry key="H4" value="97.21568005715467" />
-      <entry key="D1" value="103.64414003261231" />
-      <entry key="W1" value="104.80481903249006" />
+      <entry key="MS100" value="0.002355096611864008" />
+      <entry key="MS500" value="0.3181252245489751" />
+      <entry key="S2" value="1.1149760171839245" />
+      <entry key="S5" value="1.5622497369889996" />
+      <entry key="S10" value="1.763618770777762" />
+      <entry key="S30" value="1.916909635290416" />
+      <entry key="S60" value="1.957890057364433" />
+      <entry key="M2" value="1.9788016702648838" />
+      <entry key="M5" value="1.9914859805327765" />
+      <entry key="M10" value="1.9957465669492713" />
+      <entry key="M15" value="1.9988370198590024" />
+      <entry key="M30" value="2.318044989150721" />
+      <entry key="H1" value="7.03408011446924" />
+      <entry key="H2" value="28.113480020723554" />
+      <entry key="H4" value="72.15768135118212" />
+      <entry key="D1" value="178.8543808817311" />
+      <entry key="W1" value="211.04265865283196" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,6 +90,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Gauge Execution.Converts JPY to USD.executor": "Run",
     "Gauge Execution.Vowel counts in single word.executor": "Run",
     "Gauge Execution.example.spec (1).executor": "Run",
     "Gauge Execution.example.spec (2).executor": "Run",
@@ -133,7 +121,7 @@
       <recent name="$PROJECT_DIR$/src/test/kotlin" />
     </key>
   </component>
-  <component name="RunManager" selected="Gauge Execution.スクショが取れる">
+  <component name="RunManager" selected="Gauge Execution.Converts JPY to USD">
     <configuration name="スクショが取れる" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
       <setting name="environment" value="" />
       <setting name="specsToExecute" value="$PROJECT_DIR$/specs/sample.spec:3" />
@@ -149,9 +137,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="example.spec (2)" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
+    <configuration name="Converts JPY to USD" type="executeSpecs" factoryName="GaugeConfigurationFactory" temporary="true">
       <setting name="environment" value="" />
-      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/example.spec" />
+      <setting name="specsToExecute" value="$PROJECT_DIR$/specs/money.spec:3" />
       <setting name="tags" value="" />
       <setting name="parallelNodes" value="" />
       <setting name="execInParallel" value="false" />
@@ -211,11 +199,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gauge Execution.Converts JPY to USD" />
         <item itemvalue="Gauge Execution.スクショが取れる" />
         <item itemvalue="Gauge Execution.example.spec" />
         <item itemvalue="Gauge Execution.example.spec (4)" />
         <item itemvalue="Gauge Execution.example.spec (3)" />
-        <item itemvalue="Gauge Execution.example.spec (2)" />
       </list>
     </recent_temporary>
   </component>
